@@ -1,0 +1,24 @@
+{
+  "name": "lean-sitemap-monitor",
+  "version": "1.0.0",
+  "description": "A lean, concurrent sitemap URL status and health monitoring script.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "sitemap-monitor",
+    "broken-links",
+    "http-head",
+    "data-pipeline",
+    "url-validator"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.5",
+    "fast-xml-parser": "^4.5.0"
+  }
+}
