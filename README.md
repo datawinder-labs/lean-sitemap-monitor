@@ -1,4 +1,4 @@
-# Lean Sitemap Monitor 🚀
+# Lean Sitemap Monitor 
 
 A highly optimized, single-worker local utility to monitor URL drift and status health directly via your sitemap parameters. It uses concurrent asynchronous worker arrays to check for dead ends before they compromise downstream pipelines.
 
@@ -9,7 +9,7 @@ This repository provides a lean, parameter-driven environment to scan links quic
 
 ---
 
-## 🚀 Usage Options
+##  Usage Options
 
 * **Option A: Run Locally (Free)** – Best for running fast debugging commands on sitemaps directly from your system console or staging environment.
 * **Option B: Managed Cloud Production (Recommended)** – If you want to check long-running lists of thousands of URLs continuously, configure visual health tracking dashboards, and trigger automated Slack/Email webhooks when a path breaks without running loops on your own local system, run the **[Official Broken URL Monitor Actor on Apify](YOUR_APIFY_ACTOR_URL)**. It runs fully serverless for pennies.
